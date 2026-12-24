@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>OFF DUTY · Gemini · PLUSH CLUB</title>
+<link rel="stylesheet" href="style.css">
+<body>
+<svg width="0" height="0" style="position:absolute" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="foil" x2=".35" y2="1"><stop stop-color="#272456"/><stop offset=".18" stop-color="white"/><stop offset=".3" stop-color="#817db0"/><stop offset=".45" stop-color="white"/><stop offset=".5" stop-color="#252351"/><stop offset=".6" stop-color="#b4a8d6"/><stop offset=".77" stop-color="#fff"/><stop offset="1" stop-color="#333154"/></linearGradient>
+<symbol id="star" viewBox="0 0 100 100"><path fill="url(#foil)" stroke="white" d="M48 4Q50 -2 52 4C58 38 62 42 96 48Q102 50 96 52C62 58 58 62 52 96Q50 102 48 96C42 62 38 58 4 52Q-2 50 4 48C38 42 42 38 48 4Z"/><path fill="url(#foil)" d="M50 3Q54 48 96 50Q50 53 50 97Q49 54 3 50Q49 46 50 3"/></symbol>
+</defs></svg>
+<header><button id="home" aria-label="返回潮玩图鉴">PLUSH CLUB<sup>®</sup></button>
+<button id="sound" aria-label="切换声音"><svg viewBox="0 0 24 24"><path d="M3 9H7L13 4V20L7 15H3Z"/><path id="waves" d="M16 8Q20 12 16 16 M19 5Q26 12 19 19"/><path id="off" d="M17 10L22 15M22 10L17 15"/></svg></button></header>
+<main id="club">
+<svg class="type" viewBox="0 0 1300 420" preserveAspectRatio="none"><text x="5" y="395" font-size="510" textLength="1290" lengthAdjust="spacingAndGlyphs">GEMINI</text></svg>
+<div class="s1"><svg viewBox="0 0 100 100"><use href="#star"/></svg></div>
+<div class="s2"><svg viewBox="0 0 100 100"><use href="#star"/></svg></div>
+<div class="orbit"></div><div class="shade"></div>
+<div id="figure"><div id="float"><button id="doll" aria-label="进入 Gemini 掌机"><img src="output/Gemini-01/B-Jelly.png" alt="Gemini 果冻街机款棉花娃娃"><span id="ring"></span></button></div></div>
+<div class="badge">NO. 01</div>
+<button id="enter">进入掌机 <span>↗</span></button>
+<div class="caption"><h1>星辉双子猫娘</h1><button id="art">查看原画 ↗</button></div>
+</main>
+<section id="pocket" inert>
+<div id="machine">
+<div class="shell"></div>
+<button id="mobileBack" aria-label="返回图鉴"></button><button id="mobileAudio" aria-label="切换声音"></button>
+<div id="screen">
+<div class="land"></div><div id="impact"></div>
+<canvas id="sticker" width="640" height="640" aria-hidden="true"></canvas>
+<div id="hearts">♥♥<span>♥</span></div><div class="battery"></div>
+<div id="arrival"><div id="motion"><button id="cat" aria-label="轻戳脸颊，长按摸头，碰肚子逗笑 Gemini"><img src="assets/pixel/idle.png" alt="像素刺绣 Gemini"><span id="sprite"></span></button></div></div>
+<div id="balloon" aria-hidden="true"></div><div id="prop" aria-hidden="true"></div><div id="fly" aria-hidden="true"></div>
+<div id="lure" aria-hidden="true"><svg viewBox="0 0 24 24" shape-rendering="crispEdges"><path fill="#4d245f" d="M10 0h4v5h3v3h3v2h4v4h-4v2h-3v3h-3v5h-4v-5H7v-3H4v-2H0v-4h4V8h3V5h3z"/><path fill="#ffde24" d="M11 3h2v4h2v3h3v1h4v2h-4v1h-3v3h-2v4h-2v-4H9v-3H6v-1H2v-2h4v-1h3V7h2z"/><path fill="#fff" d="M10 9h4v6h-4z"/></svg></div>
+<div class="name">✦ GEMINI ✦</div>
+<div id="boot">✦</div>
+</div>
+<button class="hit hold" id="a" aria-label="A 轻按送心，长按抱抱"></button><button class="hit play" id="b" aria-label="B 跳一跳"></button>
+<button class="hit" id="pad" aria-label="十字键逗猫，轻点转头，长按追星" aria-keyshortcuts="ArrowLeft ArrowRight ArrowUp ArrowDown"></button>
+<div id="guard" aria-hidden="true"></div>
+</div>
+<nav><button class="pad" aria-label="逗猫"><kbd>✜</kbd> 逗猫</button><button class="hold"><kbd>A</kbd> 轻按送心 · 长按抱抱</button><button class="play"><kbd>B</kbd> 跳一跳</button></nav>
+</section>
+<div id="fx"></div>
+<dialog><button id="close" aria-label="关闭">×</button><img src="ref-zipzippipe/Gemini/gemini.png" alt="Gemini 三视图"><p>GEMINI　 /　原画 · zipzippipe</p></dialog>
+<audio preload="auto" src="assets/meow.wav"></audio>
+<script src="reactions.js"></script>
+<script src="keys.js"></script>
+<script src="app.js"></script>
+<script src="chase.js"></script>
+</body></html>
