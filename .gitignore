@@ -1,0 +1,6 @@
+.DS_Store
+# Private Sound continuation data
+/assets/*.dat
+.env
+.env.*
+node_modules/
